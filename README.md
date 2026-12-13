@@ -1,11 +1,11 @@
 # Jello's Mods Repo
 
 
-## Option 1
+## Option 1 (Auto installation)
 
 Get the [Jello mod manager](https://github.com/jellobeansx/JelloMods/releases/latest/download/JelloModManager.exe) to fetch mods automatically (recommended for evryone)
 
-## Option 2
+## Option 2 (Manual installation)
 
 Select the mod you want to download, and manually install it. Extract the zip into your Ravenfield folder. Needs [BepInEx 5.4.23.3](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.3/BepInEx_win_x64_5.4.23.3.zip), extracted into the same folder before hand
 
