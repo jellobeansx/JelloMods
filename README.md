@@ -11,7 +11,7 @@ Select the mod you want to download, and manually install it. Extract the zip in
 
 | Mod | Version | | |
 |---|---|---|---|
-| Cinematic Combatants | 1.0b | Overhauled AI & third person animations | [Download](https://github.com/jellobeansx/JelloMods/releases/latest/download/Mod_Cinematic_Combatants.zip) |
+| Cinematic Combatants | 1.1 | Overhauled AI & third person animations | [Download](https://github.com/jellobeansx/JelloMods/releases/latest/download/Mod_Cinematic_Combatants.zip) |
 | Jello's External Ravenfield Improvements | 6.4a | Gameplay tweaks | [Download](https://github.com/jellobeansx/JelloMods/releases/latest/download/Mod_Jellos_External_Ravenfield_Improvements.zip) |
 | Class Creator | 1.4a | Make classes and stuff | [Download](https://github.com/jellobeansx/JelloMods/releases/latest/download/Mod_Class_Creator.zip) |
 | MTBT | 2.2b | Battles with 0 < x < 2b teams | [Download](https://github.com/jellobeansx/JelloMods/releases/latest/download/Mod_MTBT_Multi_Team_Battles.zip) |
