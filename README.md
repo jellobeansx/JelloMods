@@ -1,7 +1,7 @@
 # Jello's Mods Repo
 
 
-## Option 1 (Auto installation)
+## Option 1 (Auto installation) 
 
 Get the [Jello mod manager](https://github.com/jellobeansx/JelloMods/releases/latest/download/JelloModManager.exe) to fetch mods automatically (recommended for evryone)
 
